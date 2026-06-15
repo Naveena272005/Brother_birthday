@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Brother</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MUSIC -->
+    <audio id="music" loop>
+        <source src="music.mp3.mpeg" type="audio/mpeg">
+    </audio>
+
+    <!-- GLITTER -->
+    <div class="glitter" id="glitter"></div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>🎉 Happy Birthday My Dear Brother 🎂</h1>
+
+        <p>You are my best friend, my protector, and my happiness ❤️</p>
+
+        <button onclick="toggleMusic()">🎵 Play / Pause Music</button>
+
+        <button onclick="scrollToMemories()">
+            💖 See Our Memories
+        </button>
+
+       <button onclick="showSurprise()">
+    🎁 Surprise
+       </button>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="memories" id="memories">
+        <h2>💖 Our Beautiful Memories 💖</h2>
+
+        <div class="gallery">
+            <img src="bday1.png" onclick="openImage(this)">
+            <img src="bday2.png" onclick="openImage(this)">
+            <img src="bday3.png" onclick="openImage(this)">
+            <img src="bday4.png" onclick="openImage(this)">
+            <img src="bday5.png" onclick="openImage(this)">
+            <img src="bday6.png" onclick="openImage(this)">
+            <img src="bday7.png" onclick="openImage(this)">
+            <img src="bday8 copy.png" onclick="openImage(this)">
+        </div>
+    </section>
+
+    <!-- POPUP -->
+
+<button onclick="showSurprise()">
+    🎁 Surprise
+</button>
+<div id="surprisePopup" class="surprise-popup">
+
+    <div class="surprise-card">
+
+        <img src="anna-special.png.jpeg" alt="Aakash Anna">
+
+        <h2>💙 Happy Birthday Annnnnaaa 🎁💙</h2>
+
+        <button onclick="closeSurprise()">
+            Close
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

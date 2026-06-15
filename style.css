@@ -1,0 +1,356 @@
+/* ==========================
+   GENERAL
+========================== */
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #000;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero {
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+}
+
+.hero h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3.5rem;
+
+    color: silver;
+
+    margin-bottom: 10px;
+
+    text-shadow:
+        0 0 10px silver,
+        0 0 20px white;
+}
+
+.hero p {
+    color: #dcdcdc;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.hero button {
+    width: 250px;
+
+    padding: 14px;
+
+    margin: 10px;
+
+    border: 1px solid silver;
+
+    border-radius: 30px;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: rgba(255,255,255,0.1);
+
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 10px silver,
+        0 0 20px white;
+}
+
+/* ==========================
+   MEMORIES SECTION
+========================== */
+
+.memories {
+    padding: 60px 20px;
+
+    text-align: center;
+
+    background: #111;
+}
+
+.memories h2 {
+    color: silver;
+
+    margin-bottom: 30px;
+}
+
+/* ==========================
+   GALLERY
+========================== */
+
+.gallery {
+    display: flex;
+
+    gap: 20px;
+
+    overflow-x: auto;
+
+    padding: 20px;
+}
+
+.gallery img {
+    width: 290px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 15px silver,
+        0 0 30px white;
+}
+
+/* ==========================
+   IMAGE POPUP
+========================== */
+
+#popup {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,0.95);
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+}
+
+#popup img {
+    max-width: 90%;
+
+    max-height: 90%;
+
+    border-radius: 20px;
+}
+
+/* ==========================
+   SURPRISE POPUP
+========================== */
+
+.surprise-popup {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,0.95);
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 10000;
+}
+
+.surprise-card {
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(10px);
+
+    padding: 25px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    animation: popupAnim 0.5s ease;
+
+    box-shadow:
+        0 0 20px silver,
+        0 0 40px white;
+}
+
+.surprise-card img {
+
+    width: 350px;
+
+    max-width: 90%;
+
+    border-radius: 20px;
+}
+
+.surprise-card h2 {
+    color: silver;
+
+    margin-top: 15px;
+}
+
+.surprise-card button {
+    margin-top: 20px;
+
+    padding: 10px 20px;
+
+    border-radius: 20px;
+
+    border: 1px solid silver;
+
+    background: transparent;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+.surprise-card button:hover {
+    box-shadow:
+        0 0 10px silver,
+        0 0 20px white;
+}
+
+/* ==========================
+   POPUP ANIMATION
+========================== */
+
+@keyframes popupAnim {
+
+    from {
+        transform: scale(0);
+    }
+
+    to {
+        transform: scale(1);
+    }
+}
+
+/* ==========================
+   GLITTER STARS
+========================== */
+
+.glitter {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+.star {
+    position: absolute;
+
+    width: 2px;
+    height: 2px;
+
+    background: silver;
+
+    border-radius: 50%;
+
+    animation: twinkle 2s infinite;
+}
+
+@keyframes twinkle {
+
+    0%,100% {
+        opacity: 0.2;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+/* ==========================
+   CURSOR SPARKLE
+========================== */
+
+.sparkle {
+    position: absolute;
+
+    width: 8px;
+    height: 8px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    box-shadow:
+        0 0 10px white,
+        0 0 20px silver;
+
+    animation: sparkleFade 0.8s linear forwards;
+
+    z-index: 99999;
+}
+
+@keyframes sparkleFade {
+
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(0);
+        opacity: 0;
+    }
+}
+
+/* ==========================
+   CONFETTI
+========================== */
+
+.confetti {
+    position: fixed;
+
+    width: 8px;
+    height: 8px;
+
+    background: silver;
+
+    border-radius: 50%;
+
+    animation: fall 2s linear forwards;
+}
+
+@keyframes fall {
+
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(500px);
+        opacity: 0;
+    }
+}
